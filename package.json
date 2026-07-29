@@ -1,0 +1,43 @@
+{
+  "name": "@relintio/vue-agent",
+  "version": "1.0.0",
+  "description": "Official Vue 3 WAF protection agent for Relintio.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "vue",
+    "vite",
+    "relintio",
+    "waf",
+    "security",
+    "bot-detection"
+  ],
+  "author": "Relintio Operations <operations@relintio.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@relintio/browser-core": "^1.0.0"
+  },
+  "peerDependencies": {
+    "vue": "^3.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Relintio/relintio-vue-agent.git"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://relintio.com/docs/quickstart/vue",
+  "bugs": {
+    "url": "https://github.com/Relintio/relintio-vue-agent/issues"
+  }
+}
