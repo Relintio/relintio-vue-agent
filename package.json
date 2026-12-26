@@ -1,6 +1,6 @@
 {
   "name": "@relintio/vue-agent",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official Vue 3 WAF protection agent for Relintio.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
